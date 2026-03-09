@@ -1,0 +1,42 @@
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\bin\Debug\net9.0\UTS.exe
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\bin\Debug\net9.0\UTS.deps.json
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\bin\Debug\net9.0\UTS.runtimeconfig.json
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\bin\Debug\net9.0\UTS.dll
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\bin\Debug\net9.0\UTS.pdb
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\obj\Debug\net9.0\UTS.GeneratedMSBuildEditorConfig.editorconfig
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\obj\Debug\net9.0\UTS.AssemblyInfoInputs.cache
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\obj\Debug\net9.0\UTS.AssemblyInfo.cs
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\obj\Debug\net9.0\UTS.csproj.CoreCompileInputs.cache
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\obj\Debug\net9.0\UTS.dll
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\obj\Debug\net9.0\refint\UTS.dll
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\obj\Debug\net9.0\UTS.pdb
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\obj\Debug\net9.0\UTS.genruntimeconfig.cache
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS\obj\Debug\net9.0\ref\UTS.dll
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\bin\Debug\net9.0\UTS.exe
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\bin\Debug\net9.0\UTS.deps.json
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\bin\Debug\net9.0\UTS.runtimeconfig.json
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\bin\Debug\net9.0\UTS.dll
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\bin\Debug\net9.0\UTS.pdb
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.GeneratedMSBuildEditorConfig.editorconfig
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.AssemblyInfoInputs.cache
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.AssemblyInfo.cs
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.csproj.CoreCompileInputs.cache
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.dll
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\obj\Debug\net9.0\refint\UTS.dll
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.pdb
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.genruntimeconfig.cache
+C:\KULIAH\SMESTER 3\Pemrograman Berbasi Object\UTS_KharismaWulandari_069\obj\Debug\net9.0\ref\UTS.dll
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\bin\Debug\net9.0\UTS.exe
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\bin\Debug\net9.0\UTS.deps.json
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\bin\Debug\net9.0\UTS.runtimeconfig.json
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\bin\Debug\net9.0\UTS.dll
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\bin\Debug\net9.0\UTS.pdb
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.AssemblyInfoInputs.cache
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.AssemblyInfo.cs
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.csproj.CoreCompileInputs.cache
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.dll
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\obj\Debug\net9.0\refint\UTS.dll
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.pdb
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\obj\Debug\net9.0\UTS.genruntimeconfig.cache
+C:\Users\Kharisma\Downloads\UTS_KharismaWulandari_069 (1)\UTS_KharismaWulandari_069\obj\Debug\net9.0\ref\UTS.dll
